@@ -25,6 +25,8 @@
       First tries /etc/os-release, falls back to lsb_release -cs 
       rites the repo definition into /etc/apt/sources.list.d/hashicorp.list.
 
+      Output: deb [arch=amd64 signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com noble main
+
       
     sudo apt update && sudo apt install terraform
 
@@ -34,3 +36,6 @@
     Verify installation with
 
       terraform -v
+
+      Output: Terraform v1.13.1
+              on linux_amd64
